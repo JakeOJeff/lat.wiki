@@ -1,6 +1,6 @@
 [ WIP : NOT DEPENDABLE ]
 
-## # 0. Introduction
+## 0. Introduction
 
 This guide describes the syntax and behavior of the LAT language.
 It covers variables, expressions, functions, control flow, printing, returning values, and additional language rules.
