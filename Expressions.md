@@ -32,4 +32,3 @@ Unary | -value
 check = (x &gt; </span><span><span class="hljs-number">20</span></span><span>) </span><span><span class="hljs-keyword">and</span></span><span> (x &lt; </span><span><span class="hljs-number">50</span></span><span>)
 </span></span></code></div></div></pre>
 <hr data-start="2324" data-end="2327">
-t-->
