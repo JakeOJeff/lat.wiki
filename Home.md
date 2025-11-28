@@ -5,19 +5,19 @@
 This guide describes the syntax and behavior of the LAT language.
 It covers variables, expressions, functions, control flow, printing, returning values, and additional language rules.
 
-_LAT _is designed to be:
+_LAT_ is designed to be:
 
-* **Readable **(inspired by Lua, Python, Ruby)
+* **Readable** (inspired by Lua, Python, Ruby)
 
-* **Minimal **(few keywords, clear block structures)
+* **Minimal** (few keywords, clear block structures)
 
-* **Safe **(explicit scoping, clean blocks)
+* **Safe** (explicit scoping, clean blocks)
 
-* **Easy **to parse (consistent grammar)
+* **Easy** to parse (consistent grammar)
 
 This manual is organized into sections for easy Wiki navigation.
 
-## # 1. Variables
+## 1. Variables
 
 LAT supports two main variable types:
 
